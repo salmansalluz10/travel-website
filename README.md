@@ -1,1 +1,1 @@
-This is my first project after leaning about html and css ;)
+Learning how to built responsive layout and strcuture
